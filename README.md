@@ -1,5 +1,5 @@
 # 💫 About Me:
-Currently managing large Meraki network campus.<br>Interested in network scripting and network automation<br>Pursuing CCNP
+Currently managing large Meraki network campus.<br>Interested in network scripting and network automation<br>
 
 
 # 💻 Tech Stack:
